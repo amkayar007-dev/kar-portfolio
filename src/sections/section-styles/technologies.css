@@ -1,0 +1,7 @@
+.tech-group { display: grid; grid-template-columns: 12rem 1fr; gap: var(--space-2); padding-block: var(--space-3); border-top: 1px solid var(--color-line); }
+.tech-group h3 { font-size: 1.15rem; }
+.tech-group ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: var(--space-2); list-style: none; }
+.tech-group li { display: flex; align-items: center; gap: 0.75rem; font-weight: 500; }
+.tech-group svg { flex: none; font-size: 2rem; color: var(--color-accent); }
+.tech-group img { width: 3.5rem; border-radius: 8px; }
+@media (max-width: 700px) { .tech-group { grid-template-columns: 1fr; } }
